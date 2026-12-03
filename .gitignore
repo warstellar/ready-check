@@ -1,0 +1,7 @@
+# Private until the author decides whether the project is public (PRODUCT.md, Open Questions).
+PRODUCT.md
+DECISIONS.md
+APPLICATION.md
+research/
+# The mock uses Blizzard textures and other authors' addon icons.
+mock/
