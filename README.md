@@ -1,20 +1,22 @@
 # Ready Check
 
-A desktop addon updater for World of Warcraft, for WoW Forever and Retail, that shows what's new in your addons before you play.
+A small desktop app that keeps World of Warcraft addons up to date, for WoW Forever and Retail.
 
-Ready Check checks the addons in every installed game client. When an update arrives, a notification names its biggest new feature. In the window, each addon lists its new features in the author's own words. You press Update when you're ready, and then Play.
+Ready Check runs in the system tray. About once an hour it checks the game's AddOns folder against CurseForge, and when it finds updates, it shows a system notification. Its window lists the addons that have updates, with the author's changelog for each new version, so you can read what changed before installing. You press Update to install the files.
+
+It also finds addons whose files failed to load in the game and reinstalls them.
+
+## How it uses CurseForge
+
+- Installed addons are matched to CurseForge projects by file fingerprint through the official API.
+- Files come only from the official CDN, and only for projects whose authors allow third-party distribution.
+- Every addon shows its author, a link to its CurseForge page and the author's changelog.
+- Each check is a couple of batched requests, about once an hour, with results cached between checks.
+- It is not a catalog: no browsing or search for new addons, no file hosting and no mirroring.
 
 ## Status
 
 Early development. It is built for the author's own use first, and a free public release may follow.
-
-## How it uses CurseForge
-
-- Installed addons are identified by CurseForge file fingerprints through the official API.
-- Files come only from the official CDN, and only for projects whose authors allow third-party distribution.
-- Every addon shows its author, a link to its CurseForge page and the author's own changelog.
-- It checks about once an hour with batched requests and caches the results between checks.
-- It hosts no files and does not mirror the catalog.
 
 ## Platform
 
